@@ -22,7 +22,7 @@
 
 ## Quick start
 
-1. Download MVMLighting Pulse Pro [here](
+1. Download MVMLighting Pulse Pro [here](https://github.com/MVM-Lighting/AIShowcreator/blob/release/LICENSE)
 2. Launch MVMLighting and open the **Start-Guide** from the top-right corner.
 3. Click **Auto-Configure grandMA3 Now**. MVMLighting enables the session and configures OSC input on port `8000`, including `Receive` and `ReceiveCommand`.
 4. In MVMLighting, click **Read Patch** to detect supported fixtures, including moving spots, moving washes, LED bars, and haze/fog fixtures.
