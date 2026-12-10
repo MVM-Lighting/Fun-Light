@@ -17,7 +17,7 @@
 
 - newest version of MVMLighting
 - grandMA3 2.5.1 or newer
-- macOS or Windows **(!!!only tested on Windows 11!!!)**
+- macOS or Windows
 - Python 3.11 or newer
 
 ## Quick start
