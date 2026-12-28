@@ -9,7 +9,6 @@
 - Queue tracks and analyze upcoming songs while audio continues playing.
 - Prepare sequences in grandMA3 without interrupting the live show, then crossfade audio and lighting automatically over **0–12 seconds**.
 - End full-song sequences with a soft **3-second fade to black**.
-- Update presets and cues using `/Overwrite /NC` to avoid confirmation popups in grandMA3.
 - In **TIMECODE** mode, use the built-in player to trigger grandMA3's internal Timecode slot.
 - Control dimmer, hue, saturation, fog encoders, and the Grand Master from the app.
 
