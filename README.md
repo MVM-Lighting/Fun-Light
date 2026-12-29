@@ -1,6 +1,7 @@
 # MVMLighting
 
 **MVMLighting Pulse Pro** is a lighting and timecode controller for **grandMA3** on macOS and Windows. It supports portable use and permanent installation.
+![](pictures/UI_1.png)
 
 ## Features
 
