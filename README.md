@@ -36,6 +36,7 @@
    - Set Row 1 **Port** to `8000`.
    - Set **Receive** and **ReceiveCommand** to **Yes**.
 6. Configure the show from **Settings** (gear icon) in MVMLighting.
+7. For Issues please either use the `Feedback` button provided in the Programm or report an Issue [here](https://github.com/MVM-Lighting/Fun-Light/issues)
 
 ![](images/UI_1.png)
 
