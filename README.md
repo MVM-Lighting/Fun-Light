@@ -1,7 +1,10 @@
 # MVMLighting
 
+
+
 **MVMLighting Pulse Pro** is a lighting and timecode controller for **grandMA3** on macOS and Windows. It supports portable use and permanent installation.
-![](pictures/UI_1.png)
+   
+![](images/UI_2.png)
 
 ## Features
 
@@ -23,7 +26,7 @@
 ## Quick start
 
 1. Download MVMLighting Pulse Pro [here](https://github.com/MVM-Lighting/Pulse-Pro/releases/)
-2. Launch MVMLighting and open the **Start-Guide** from the top-right corner.
+2. Launch MVMLighting and you should be greeted by the **Setup Screen** like the one below.
 3. Click **Auto-Configure grandMA3 Now**. MVMLighting enables the session and configures OSC input on port `8000`, including `Receive` and `ReceiveCommand`.
 4. In MVMLighting, click **Read Patch** to detect supported fixtures, including moving spots, moving washes, LED bars, and haze/fog fixtures.
 5. Confirm the OSC settings in grandMA3 if needed:
@@ -33,6 +36,8 @@
    - Set Row 1 **Port** to `8000`.
    - Set **Receive** and **ReceiveCommand** to **Yes**.
 6. Configure the show from **Settings** (gear icon) in MVMLighting.
+
+![](images/UI_1.png)
 
 ## Settings
 
@@ -51,6 +56,7 @@ Queue multiple tracks in the playlist. MVMLighting can analyze the next song sil
 
 For full-song analysis, MVMLighting creates a musical cue arc of 18–48 cues and a soft 3-second fade-to-black ending. Energetic cues can launch multi-step pan and tilt phasers on moving spots and moving washes.
 
+![](images/UI_1.png)
 ## Controls and shortcuts
 
 | Action | Control |
