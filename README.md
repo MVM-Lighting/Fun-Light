@@ -8,7 +8,7 @@
 
 ## Features
 
-- Analyze full songs and build musical cue arcs with an **unlimited amount of cues**, including intro, groove, break, build, drop, and outro sections.
+- Analyze full songs and build musical cue arcs with an **unlimited amount of cues***, including intro, groove, break, build, drop, and outro sections.
 - Generate moving-head pan and tilt phasers for moving spots and moving washes, including Figure 8, Ballyhoo, pan sweep, and tilt wave actions.
 - Queue tracks and analyze upcoming songs while audio continues playing.
 - Prepare sequences in grandMA3 without interrupting the live show, then crossfade audio and lighting automatically over **0–12 seconds**.
@@ -75,3 +75,6 @@ In **TIMECODE** mode, the bottom player controls grandMA3's internal Timecode sl
 ## Portable and installed use
 
 MVMLighting can run portably from a USB drive or be installed permanently. The guide lists DMG installation for macOS and Setup.exe for Windows. Installed workspace data is stored in `Documents/MVMLighting`.
+
+
+***Paid subscription only!**
